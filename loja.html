@@ -530,43 +530,23 @@ function getCategorias(){return getData(KEYS.categorias,['Vestidos','Blusas','Ca
 // ============================================================
 function produtosDefault(){
   return [
-    {id:1,nome:'Vestido Floral Midi',cat:'Vestidos',custo:75,venda:149,cor:'Floral',fornecedor:'Modas São Paulo',variacoes:[{tam:'P',barcode:'7891234560001',estoque:6},{tam:'M',barcode:'7891234560002',estoque:8},{tam:'G',barcode:'7891234560003',estoque:4}]},
-    {id:2,nome:'Blusa Cropped Linho',cat:'Blusas',custo:42,venda:89,cor:'Bege',fornecedor:'Têxtil Norte',variacoes:[{tam:'P',barcode:'7891234560011',estoque:2},{tam:'M',barcode:'7891234560012',estoque:2}]},
-    {id:3,nome:'Calça Wide Leg',cat:'Calças',custo:85,venda:179,cor:'Preto',fornecedor:'Confecções Sul',variacoes:[{tam:'36',barcode:'7891234560021',estoque:3},{tam:'38',barcode:'7891234560022',estoque:4},{tam:'40',barcode:'7891234560023',estoque:3},{tam:'42',barcode:'7891234560024',estoque:2}]},
-    {id:4,nome:'Saia Midi Plissada',cat:'Saias',custo:60,venda:129,cor:'Terracota',fornecedor:'Modas São Paulo',variacoes:[{tam:'P',barcode:'7891234560031',estoque:1},{tam:'M',barcode:'7891234560032',estoque:1},{tam:'G',barcode:'7891234560033',estoque:1}]},
-    {id:5,nome:'Conjunto Linho Bege',cat:'Conjuntos',custo:150,venda:320,cor:'Bege',fornecedor:'Têxtil Norte',variacoes:[{tam:'M',barcode:'7891234560041',estoque:4},{tam:'G',barcode:'7891234560042',estoque:3}]},
-    {id:6,nome:'Cropped Tricot',cat:'Blusas',custo:55,venda:119,cor:'Rosa',fornecedor:'Malhas Finas',variacoes:[{tam:'P',barcode:'7891234560051',estoque:1},{tam:'M',barcode:'7891234560052',estoque:1}]},
-    {id:7,nome:'Vestido Ombro a Ombro',cat:'Vestidos',custo:90,venda:199,cor:'Branco',fornecedor:'Modas São Paulo',variacoes:[{tam:'P',barcode:'7891234560061',estoque:2},{tam:'M',barcode:'7891234560062',estoque:3},{tam:'G',barcode:'7891234560063',estoque:2},{tam:'GG',barcode:'7891234560064',estoque:2}]},
-    {id:8,nome:'Shorts Jeans',cat:'Calças',custo:48,venda:99,cor:'Azul',fornecedor:'Jeans Brasil',variacoes:[{tam:'36',barcode:'7891234560071',estoque:3},{tam:'38',barcode:'7891234560072',estoque:4},{tam:'40',barcode:'7891234560073',estoque:4},{tam:'42',barcode:'7891234560074',estoque:2},{tam:'44',barcode:'7891234560075',estoque:2}]},
   ];
 }
 function vendasDefault(){
   const today = new Date();
   function daysAgo(n){const d=new Date(today);d.setDate(d.getDate()-n);return d.toISOString().split('T')[0]}
-  return [
-    {id:1,data:daysAgo(1),produtos:'Vestido Floral Midi × 2',cliente:'Ana Paula',pagamento:'Pix',parcelas:'À vista',total:298,status:'Pago',obs:''},
-    {id:2,data:daysAgo(2),produtos:'Blusa Cropped Linho × 1',cliente:'',pagamento:'Crédito',parcelas:'2×',total:89,status:'Pago',obs:''},
-    {id:3,data:daysAgo(2),produtos:'Calça Wide Leg × 1',cliente:'Fernanda Lima',pagamento:'Débito',parcelas:'À vista',total:179,status:'Pago',obs:''},
-    {id:4,data:daysAgo(3),produtos:'Saia Midi Plissada × 3',cliente:'Juliana M.',pagamento:'Pix',parcelas:'À vista',total:387,status:'Pendente',obs:'Encomenda'},
-    {id:5,data:daysAgo(4),produtos:'Conjunto Linho Bege × 1',cliente:'',pagamento:'Crédito',parcelas:'3×',total:320,status:'Pago',obs:''},
+  return [ 
+
   ];
 }
 function despesasDefault(){
   const today = new Date();
   function daysAgo(n){const d=new Date(today);d.setDate(d.getDate()-n);return d.toISOString().split('T')[0]}
   return [
-    {id:1,data:daysAgo(1),desc:'Reposição Vestidos',cat:'Fornecedor',valor:900},
-    {id:2,data:daysAgo(5),desc:'Instagram Ads — Abril',cat:'Marketing',valor:200},
-    {id:3,data:daysAgo(9),desc:'Aluguel mensal',cat:'Aluguel',valor:2900},
-    {id:4,data:daysAgo(12),desc:'Reposição Blusas e Calças',cat:'Fornecedor',valor:1500},
-    {id:5,data:daysAgo(15),desc:'Energia elétrica',cat:'Energia / Água',valor:280},
   ];
 }
 function clientesDefault(){
   return [
-    {id:1,nome:'Ana Paula Souza',tel:'(11) 98765-4321',email:'ana@email.com',nasc:'1990-05-15',obs:'Prefere tamanho M'},
-    {id:2,nome:'Fernanda Lima',tel:'(11) 91234-5678',email:'fernanda@email.com',nasc:'1988-11-22',obs:''},
-    {id:3,nome:'Juliana Martins',tel:'(11) 97654-3210',email:'juliana@email.com',nasc:'1995-03-08',obs:'Adora vestidos florais'},
   ];
 }
 
